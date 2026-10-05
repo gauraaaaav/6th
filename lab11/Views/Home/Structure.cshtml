@@ -1,0 +1,15 @@
+﻿@model List<FolderInfo>
+@{
+    ViewData["Title"] = "Project Structure";
+}
+
+<h2>Default project folder structure</h2>
+<table class="table table-bordered table-striped">
+    <thead><tr><th>Folder / File</th><th>Purpose</th></tr></thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr><td><code>@item.Name</code></td><td>@item.Purpose</td></tr>
+        }
+    </tbody>
+</table>

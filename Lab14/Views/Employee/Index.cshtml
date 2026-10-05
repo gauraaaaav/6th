@@ -1,0 +1,30 @@
+﻿@model List<Employee>
+@{
+    ViewData["Title"] = "Employees";
+}
+
+<h2>Employees</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+
+<p><a asp-action="Create" class="btn btn-success">Add Employee</a></p>
+
+@if (!Model.Any())
+{
+    <p class="text-muted">No employees saved yet.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Age</th><th>Salary</th><th>Phone</th></tr></thead>
+        <tbody>
+            @foreach (var e in Model)
+            {
+                <tr><td>@e.Id</td><td>@e.Name</td><td>@e.Email</td><td>@e.Age</td><td>@e.Salary.ToString("N0")</td><td>@e.Phone</td></tr>
+            }
+        </tbody>
+    </table>
+}

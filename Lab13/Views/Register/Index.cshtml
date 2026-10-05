@@ -1,0 +1,86 @@
+﻿@model Lab13.Models.RegisterModel
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <style>
+            body {
+                font-family: Arial;
+                background-color: #f2f2f2;
+                padding: 40px;
+            }
+
+            .container {
+                width: 400px;
+                margin: auto;
+                background: white;
+                padding: 30px;
+                border-radius: 10px;
+            }
+
+            input {
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                margin-bottom: 15px;
+                box-sizing: border-box;
+            }
+
+            button {
+                width: 100%;
+                padding: 10px;
+                background-color: #333;
+                color: white;
+                border: none;
+                cursor: pointer;
+            }
+
+            .success {
+                color: green;
+            }
+
+            .error {
+                color: red;
+            }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Registration Form</h2>
+
+        <form asp-controller="Register"
+              asp-action="Index"
+              method="post">
+
+            <label asp-for="Name">Name</label>
+            <input asp-for="Name" />
+            <span asp-validation-for="Name" class="error"></span>
+
+            <label asp-for="Email">Email</label>
+            <input asp-for="Email" type="email" />
+            <span asp-validation-for="Email" class="error"></span>
+
+            <label asp-for="Password">Password</label>
+            <input asp-for="Password" type="password" />
+            <span asp-validation-for="Password" class="error"></span>
+
+            <br />
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        @if (ViewBag.Message != null)
+        {
+            <p class="success">@ViewBag.Message</p>
+        }
+
+    </div>
+
+</body>
+</html>

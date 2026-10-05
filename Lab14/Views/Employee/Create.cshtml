@@ -1,0 +1,63 @@
+﻿@model Employee
+@{
+    ViewData["Title"] = "Add Employee";
+    bool serverOnly = ViewBag.ServerOnly == true;
+}
+
+<h2>Add Employee</h2>
+
+@if (serverOnly)
+{
+    <div class="alert alert-warning">
+        <strong>Server-side only mode:</strong> client scripts are NOT loaded; validation runs in the controller.
+        <a asp-action="Create">Switch back to client-side validation</a>
+    </div>
+}
+else
+{
+    <div class="alert alert-info">
+        <strong>Client-side validation is ON.</strong>
+        <a asp-action="Create" asp-route-server="true">Test server-side only</a>
+    </div>
+}
+
+<form action="@Url.Action("Create", "Employee", new { server = serverOnly ? "true" : null })" method="post" novalidate="@(serverOnly ? "novalidate" : null)">
+    @Html.AntiForgeryToken()
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Email" class="form-label"></label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Age" class="form-label"></label>
+        <input asp-for="Age" class="form-control" />
+        <span asp-validation-for="Age" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Salary" class="form-label"></label>
+        <input asp-for="Salary" class="form-control" />
+        <span asp-validation-for="Salary" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Phone" class="form-label"></label>
+        <input asp-for="Phone" class="form-control" />
+        <span asp-validation-for="Phone" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Index" class="btn btn-link">Back</a>
+</form>
+
+@section Scripts {
+    @if (!serverOnly)
+    {
+        <partial name="_ValidationScriptsPartial" />
+    }
+}

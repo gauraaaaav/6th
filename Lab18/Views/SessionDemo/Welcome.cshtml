@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Welcome";
+}
+
+<h2>Page 2: Welcome, @ViewBag.UserName!</h2>
+<p>This name was <strong>read from Session State</strong> in a different action and page.</p>
+<ul>
+    <li>Page views in this session: <strong>@ViewBag.Visits</strong> (refresh to see it increase)</li>
+    <li>Session id: <code>@ViewBag.SessionId</code></li>
+</ul>
+<a asp-action="Clear" class="btn btn-outline-danger">Clear Session</a>
+<a asp-action="SetName" class="btn btn-link">Change name</a>

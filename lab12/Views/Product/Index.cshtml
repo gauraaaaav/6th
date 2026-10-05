@@ -1,0 +1,23 @@
+﻿@model IEnumerable<Product>
+@{
+    ViewData["Title"] = "Product List";
+}
+
+<h2>Product List</h2>
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr><th>ID</th><th>Name</th><th>Category</th><th>Price (Rs.)</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>@item.Category</td>
+                <td>@item.Price.ToString("N2")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+<p>Total products: <strong>@Model.Count()</strong></p>

@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\net project\\Lab18\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D014F3F-195C-41C0-B031-B8DD03C32AF4}|Lab18.csproj|c:\\net project\\lab18\\views\\sessiondemo\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D014F3F-195C-41C0-B031-B8DD03C32AF4}|Lab18.csproj|solutionrelative:views\\sessiondemo\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D014F3F-195C-41C0-B031-B8DD03C32AF4}|Lab18.csproj|c:\\net project\\lab18\\views\\sessiondemo\\setname.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D014F3F-195C-41C0-B031-B8DD03C32AF4}|Lab18.csproj|solutionrelative:views\\sessiondemo\\setname.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D014F3F-195C-41C0-B031-B8DD03C32AF4}|Lab18.csproj|c:\\net project\\lab18\\controllers\\sessiondemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D014F3F-195C-41C0-B031-B8DD03C32AF4}|Lab18.csproj|solutionrelative:controllers\\sessiondemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D014F3F-195C-41C0-B031-B8DD03C32AF4}|Lab18.csproj|c:\\net project\\lab18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D014F3F-195C-41C0-B031-B8DD03C32AF4}|Lab18.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Welcome.cshtml",
+              "DocumentMoniker": "C:\\net project\\Lab18\\Views\\SessionDemo\\Welcome.cshtml",
+              "RelativeDocumentMoniker": "Views\\SessionDemo\\Welcome.cshtml",
+              "ToolTip": "C:\\net project\\Lab18\\Views\\SessionDemo\\Welcome.cshtml",
+              "RelativeToolTip": "Views\\SessionDemo\\Welcome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-05T06:03:14.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SetName.cshtml",
+              "DocumentMoniker": "C:\\net project\\Lab18\\Views\\SessionDemo\\SetName.cshtml",
+              "RelativeDocumentMoniker": "Views\\SessionDemo\\SetName.cshtml",
+              "ToolTip": "C:\\net project\\Lab18\\Views\\SessionDemo\\SetName.cshtml*",
+              "RelativeToolTip": "Views\\SessionDemo\\SetName.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-05T06:02:35.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SessionDemoController.cs",
+              "DocumentMoniker": "C:\\net project\\Lab18\\Controllers\\SessionDemoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SessionDemoController.cs",
+              "ToolTip": "C:\\net project\\Lab18\\Controllers\\SessionDemoController.cs",
+              "RelativeToolTip": "Controllers\\SessionDemoController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-05T06:02:06.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\net project\\Lab18\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\net project\\Lab18\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-05T06:00:54.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

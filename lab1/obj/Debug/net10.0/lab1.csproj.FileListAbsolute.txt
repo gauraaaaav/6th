@@ -1,0 +1,14 @@
+C:\net project\lab1\bin\Debug\net10.0\lab1.exe
+C:\net project\lab1\bin\Debug\net10.0\lab1.deps.json
+C:\net project\lab1\bin\Debug\net10.0\lab1.runtimeconfig.json
+C:\net project\lab1\bin\Debug\net10.0\lab1.dll
+C:\net project\lab1\bin\Debug\net10.0\lab1.pdb
+C:\net project\lab1\obj\Debug\net10.0\lab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\net project\lab1\obj\Debug\net10.0\lab1.AssemblyInfoInputs.cache
+C:\net project\lab1\obj\Debug\net10.0\lab1.AssemblyInfo.cs
+C:\net project\lab1\obj\Debug\net10.0\lab1.csproj.CoreCompileInputs.cache
+C:\net project\lab1\obj\Debug\net10.0\lab1.dll
+C:\net project\lab1\obj\Debug\net10.0\refint\lab1.dll
+C:\net project\lab1\obj\Debug\net10.0\lab1.pdb
+C:\net project\lab1\obj\Debug\net10.0\lab1.genruntimeconfig.cache
+C:\net project\lab1\obj\Debug\net10.0\ref\lab1.dll

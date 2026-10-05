@@ -1,0 +1,20 @@
+﻿@model List<Employee>
+@{
+    ViewData["Title"] = "Employees";
+}
+
+<h2>Employees</h2>
+<table class="table table-striped">
+    <thead><tr><th>ID</th><th>Name</th><th>Department</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var e in Model)
+        {
+            <tr>
+                <td>@e.Id</td>
+                <td>@e.Name</td>
+                <td>@e.Department</td>
+                <td><a asp-controller="Employee" asp-action="Details" asp-route-id="@e.Id">Details</a></td>
+            </tr>
+        }
+    </tbody>
+</table>
