@@ -1,0 +1,19 @@
+CREATE DATABASE IF NOT EXISTS ecommerce_lab2;
+USE ecommerce_lab2;
+
+CREATE TABLE IF NOT EXISTS members (
+  member_id INT AUTO_INCREMENT PRIMARY KEY,
+  full_name VARCHAR(100) NOT NULL,
+  email VARCHAR(150) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL,
+  joined_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS purchases (
+  purchase_id INT AUTO_INCREMENT PRIMARY KEY,
+  member_id INT NOT NULL,
+  item_name VARCHAR(120) NOT NULL,
+  item_price DECIMAL(10,2) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (member_id) REFERENCES members(member_id)
+);

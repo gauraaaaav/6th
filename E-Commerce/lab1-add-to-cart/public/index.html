@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>E-Commerce Store</h1>
+
+<div class="card">
+    <img src="images/headphone.jpg">
+    <h3>Sony Headphones</h3>
+    <p>Rs. 48000</p>
+    <button onclick="order('Sony Headphones',48000)">Add to Cart</button>
+</div>
+
+<div class="card">
+    <img src="images/watch.jpg">
+    <h3>Apple Watch</h3>
+    <p>Rs. 65000</p>
+    <button onclick="order('Apple Watch',65000)">Add to Cart</button>
+</div>
+
+<h2>Place Your Order</h2>
+
+<form id="frm">
+    <input id="name" placeholder="Name" required>
+    <input id="email" type="email" placeholder="Email" required>
+    <input id="password" type="password" placeholder="Password" required>
+    <input id="phone" placeholder="Phone" required>
+    <textarea id="address" placeholder="Address" required></textarea>
+    <button type="submit">Place Order</button>
+</form>
+
+<p id="msg"></p>
+
+<script src="app.js"></script>
+</body>
+</html>

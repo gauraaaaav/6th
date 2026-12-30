@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Checkout Form</h1>
+
+    <div class="tabs">
+        <span id="tab1" class="active">1. Address</span>
+        <span id="tab2">2. Payment</span>
+        <span id="tab3">3. Review</span>
+    </div>
+
+    <form id="checkoutForm">
+
+        <section class="step" data-step="1">
+            <h2>Billing Details</h2>
+
+            <label>Address</label>
+            <textarea id="address" required></textarea>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <p id="addressError" class="error"></p>
+
+            <button type="button" id="toPayment">Next</button>
+        </section>
+
+        <section class="step" data-step="2" hidden>
+            <h2>Payment Details</h2>
+
+            <label>eSewa ID (10 digits)</label>
+            <input type="text" id="esewaId" maxlength="10" required>
+
+            <p id="paymentError" class="error"></p>
+
+            <button type="button" id="backAddress">Back</button>
+            <button type="button" id="toReview">Next</button>
+        </section>
+
+        <section class="step" data-step="3" hidden>
+            <h2>Review Details</h2>
+
+            <div id="summary"></div>
+
+            <label>Signature Name</label>
+            <input type="text" id="signature" required>
+
+            <p id="reviewError" class="error"></p>
+
+            <button type="button" id="backPayment">Back</button>
+            <button type="submit">Submit Checkout</button>
+        </section>
+
+    </form>
+
+    <p id="result"></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
