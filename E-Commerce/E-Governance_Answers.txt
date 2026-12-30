@@ -1,0 +1,231 @@
+E-GOVERNANCE: QUESTIONS AND ANSWERS
+Case study: Online Grievance System
+
+
+Q1. DESIGN THE E-GOVERNANCE ARCHITECTURE OF YOUR OWN CASE STUDY PROJECT
+=======================================================================
+
+Introduction
+The Online Grievance System lets citizens submit complaints about public
+services, track them with a tracking number and receive updates. It mainly
+supports G2C (Government to Citizen) interaction, along with C2G (citizen
+submissions and feedback) and G2E (tools for government employees).
+
+Architecture diagram  ( * = proposed, not yet built)
+
+ +------------------------------------------------------------------+
+ | 1. USERS:   Citizen | Department Admin | Super Admin | Visitor   |
+ +------------------------------------------------------------------+
+                                  |
+ +------------------------------------------------------------------+
+ | 2. ACCESS CHANNELS:  Web browser | Mobile app* | SMS*            |
+ +------------------------------------------------------------------+
+                                  |  Internet (HTTPS*)
+ +------------------------------------------------------------------+
+ | 3. PRESENTATION:  Home, Register, Login, Track, Dashboards       |
+ +------------------------------------------------------------------+
+                                  |
+ +------------------------------------------------------------------+
+ | 4. APPLICATION / SERVICES (PHP on Apache)                        |
+ |    Authentication | Submission | Tracking | Processing |         |
+ |    Notification | Feedback | Administration | Reports            |
+ +------------------------------------------------------------------+
+                                  |
+ +------------------------------------------------------------------+
+ | 5. INTEGRATION*:  National ID | Nagarik App | SMS/Email gateway  |
+ |                   | Hello Sarkar                                 |
+ +------------------------------------------------------------------+
+                                  |
+ +------------------------------------------------------------------+
+ | 6. DATA:  MySQL database | File storage | Backup*                |
+ +------------------------------------------------------------------+
+                                  |
+ +------------------------------------------------------------------+
+ | 7. INFRASTRUCTURE:  Server | Network | Data centre (GIDC)*       |
+ +------------------------------------------------------------------+
+   SECURITY (all layers): password hashing, role-based access,
+   CSRF protection, prepared statements, audit log
+
+Explanation of layers
+1. Users: people who use the system, each with a different role.
+2. Access channels: how users reach the system. Only the web exists now.
+3. Presentation: the screens users see.
+4. Application: the business logic, for example validating a complaint and
+   creating its tracking number.
+5. Integration: links to other government systems, for example verifying a
+   citizen through National ID.
+6. Data: stores users, grievances, history and attachments.
+7. Infrastructure: the hardware and network that run everything.
+
+
+Q2. ISSUES IN E-GOVERNANCE IMPLEMENTATION AND THEIR SOLUTIONS
+=============================================================
+
+1. Poor infrastructure (weak internet, power cuts)
+   Solution: extend optical fibre and mobile broadband, use backup power,
+   and design lightweight pages for slow connections.
+
+2. Digital divide and low digital literacy
+   Solution: digital literacy training, help desks at ward offices, and a
+   local-language interface.
+
+3. High cost of setup and maintenance
+   Solution: phased implementation, shared government cloud, open-source
+   software and a dedicated maintenance budget.
+
+4. Security and privacy threats
+   Solution: encryption, strong authentication, access control, regular
+   security audits and enforcement of privacy law.
+
+5. Lack of skilled human resources
+   Solution: train staff, recruit IT officers and offer career incentives.
+
+6. Resistance to change
+   Solution: involve employees early, train them and show how the system
+   reduces their workload. Leadership must support it.
+
+7. Weak legal and policy framework
+   Solution: update electronic transaction, data protection and cyber laws.
+
+8. Lack of interoperability (offices use separate systems)
+   Solution: common standards, APIs and a national enterprise architecture.
+
+9. Lack of trust
+   Solution: transparent status tracking, timely responses and protection
+   of citizens' data.
+
+10. Poor sustainability (projects stop after funding or leadership changes)
+    Solution: long-term plans, clear ownership and regular monitoring.
+
+In the case study: status history builds trust and role-based access
+improves security. Missing SMS alerts and a Nepali interface are still gaps.
+
+
+Q3. WHY IS IT INFRASTRUCTURE NEEDED? EXPLAIN NETWORK AND COMPUTING
+    INFRASTRUCTURE
+==================================================================
+
+Why it is needed
+IT infrastructure is the foundation on which e-governance services run.
+It is needed to:
+ - deliver services 24 hours a day to people in any location
+ - store and process large amounts of government data
+ - connect ministries, provinces and local levels so they can share data
+ - protect information and keep services available
+ - support growth in the number of users
+
+A. Network infrastructure
+ - LAN: connects computers within one office.
+ - MAN: connects offices within a city.
+ - WAN: connects offices across the country.
+ - Internet: connects citizens to government services.
+ - Intranet and extranet: private networks for staff and partner agencies.
+ - Devices: routers, switches, access points, modems, load balancers.
+ - Media: optical fibre, copper cable, wireless, mobile (4G/5G), satellite
+   for remote areas.
+ - Network security: firewalls, VPN, intrusion detection and prevention.
+
+B. Computing infrastructure
+ - Servers: web, application, database and backup servers.
+ - Storage: SAN, NAS and cloud storage.
+ - Data centre: secure place for servers with cooling and power backup.
+ - Disaster recovery site: keeps services running if the main site fails.
+ - Cloud and virtualisation: flexible use of computing resources.
+ - Client devices: computers, mobiles, kiosks, printers, scanners.
+ - System software: operating systems, database management systems.
+ - Support: UPS, generator, monitoring tools and technical staff.
+
+Example: the grievance system needs a web server (Apache), a database server
+(MySQL), storage for attachments and backups, and an internet connection for
+citizens and departments.
+
+
+Q4. CHALLENGES IN IMPLEMENTING THE NATIONAL IDENTITY CARD IN NEPAL
+==================================================================
+
+Introduction
+The National ID (Rastriya Parichaya Patra) gives each citizen a unique
+National Identity Number based on personal and biometric details. First
+distribution began in 2018. About 20 million people have enrolled, but only
+about 7.8 million cards had been printed by mid-2026.
+
+Challenges
+1. Printing and distribution backlog: the gap between enrolment and cards
+   is very large. Printing machine problems have slowed production.
+2. Uncollected cards: many people do not visit offices to collect them.
+3. System failures: from July 2026, authentication problems disrupted
+   services at government agencies linked to the system.
+4. Technical capacity and vendor dependence: key functions relied on foreign
+   suppliers. The government cancelled a maintenance tender to manage the
+   system itself, despite concerns about its capacity.
+5. Exclusion: a citizenship certificate is required to enrol, so people
+   without one are left out.
+6. Privacy and data security: a central biometric database is an attractive
+   target, and data protection is considered weak.
+7. Incomplete integration: some offices still ask for paper documents.
+8. Geography and awareness: remote areas are hard to serve and many people
+   do not understand the card's use.
+9. Limited staff and infrastructure.
+10. Physical damage: about 800,000 cards were reported damaged during the
+    September 2025 protests.
+
+Solutions
+ - Increase printing capacity and maintain the machines.
+ - Deliver cards through ward offices and mobile teams; send SMS reminders.
+ - Train local technical staff and keep backup and recovery systems.
+ - Strengthen data protection law and carry out security audits.
+ - Provide another route for people with missing documents.
+ - Accept the National ID number while the card is pending.
+
+
+Q5. IT INFRASTRUCTURES FOR E-GOVERNMENT AND E-GOVERNANCE INITIATIVES IN NEPAL
+=============================================================================
+
+A. IT infrastructures needed
+1. Network infrastructure: fibre backbone, LAN/WAN, internet, mobile network.
+2. Computing infrastructure: servers, computers and storage.
+3. Data infrastructure: data centre, databases, backup, disaster recovery.
+4. Software infrastructure: operating systems, DBMS, web and application
+   software, middleware and APIs.
+5. Security infrastructure: firewalls, encryption, Public Key
+   Infrastructure (PKI) and digital signatures.
+6. Identity infrastructure: National ID and authentication services.
+7. Payment infrastructure: digital payment gateways.
+8. Access infrastructure: web portals, mobile apps, kiosks, call centres.
+9. Human resources: trained technical and administrative staff.
+
+B. E-governance initiatives in Nepal
+1. E-Governance Master Plan (2006): early roadmap for e-government.
+2. Electronic Transactions Act, 2063 (2008): legal recognition of electronic
+   records and digital signatures.
+3. Government Integrated Data Centre (GIDC): central hosting for government
+   data and systems.
+4. Digital Nepal Framework (2019): digital plan covering eight sectors.
+5. Nagarik App: one mobile app for several government services.
+6. National Identity Card: unique digital identity.
+7. E-Passport: machine-verifiable passport with a chip.
+8. Electronic Government Procurement (e-GP): online public tendering.
+9. Online tax services: PAN registration and tax filing.
+10. Nepal National Single Window: online trade clearance.
+11. Hello Sarkar: public grievance handling through hotline 1111 and online.
+12. E-Governance Blueprint (2025): plan for using digital technology in
+    service delivery and public administration.
+
+Conclusion
+Nepal has a legal and policy base and several working services. The main
+gaps are integration between agencies, reliable infrastructure, data
+protection, skilled staff and access in rural areas.
+
+
+SOURCES FOR CURRENT FACTS (check before quoting)
+================================================
+- Kathmandu Post, national ID tender, 22 June 2026:
+  https://kathmandupost.com/national/2026/06/22/government-cancels-national-id-tender-plans-in-house-management
+- Kathmandu Post, authentication failures, 1 August 2026:
+  https://kathmandupost.com/national/2026/08/01/national-id-authentication-failures-disrupt-public-services
+- myRepublica, national ID backlog:
+  https://www.myrepublica.nagariknetwork.com/news/national-id-backlog-details-of-20m-collected-only-75m-cards-printed-19-46.html
+- World Bank, digital service delivery in federal Nepal:
+  https://documents1.worldbank.org/curated/en/099062525071015692/pdf/P175376-f7a87c69-0968-4176-88c7-1f03bc266bb9.pdf
+- Nepal News, E-Governance Blueprint and Digital Nepal:
+  https://english.nepalnews.com/s/science-technology/digital-by-name-physical-by-nature/
